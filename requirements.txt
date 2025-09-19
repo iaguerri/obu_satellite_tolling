@@ -1,8 +1,4 @@
 streamlit
-folium
-streamlit-folium
-keplergl
-streamlit_keplergl
 plotly
-ipykernel
-
+pandas
+geopandas
