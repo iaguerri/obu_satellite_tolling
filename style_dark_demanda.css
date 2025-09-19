@@ -1,0 +1,246 @@
+/* ===== CONFIGURACIÓN GLOBAL ===== */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+/* ----- VARIABLES GLOBALES DEL TEMA ----- */
+:root {
+    /* Colores principales */
+    --primary-color: #78324f;
+    --primary-hover: #9A647B;
+    --primary-text-color: #4a4a4a;
+
+    /* Colores de estado */
+    --warning-color: #ffc539;
+    --danger-color: #d0021b;
+    --success-color: #72c850;
+
+    /* Textos */
+    --text-primary: #4a4a4a;
+    --text-secondary: #9b9b9b;
+    --text-muted: #a4a4a4;
+
+    /* Bordes y Sombras */
+    --border-color: #cccccc;
+    --shadow-small: 0 2px 7px rgba(96, 96, 96, 0.24);
+    --shadow-medium: 0 0 10px rgba(96, 96, 96, 0.5);
+
+    /* Gradientes (basados en la paleta) */
+    --gradient-primary: linear-gradient(135deg, #78324f 0%, #9A647B 100%);
+}
+
+/* ===== RESET Y CONFIGURACIÓN BASE ===== */
+.stApp {
+    background: #f4f4f4 !important;
+    font-family: 'Open Sans', 'Helvetica Neue', 'sans-serif' !important;
+    color: #4a4a4a !important;
+    color: var(--text-primary) !important;
+}
+
+/* .stApp * {
+    color: inherit;
+} */
+
+.stApp h1, .stApp h2, .stApp h3, .stApp h4, .stApp h5, .stApp h6 {
+    color: #78324f !important;
+    font-family: 'Open Sans', 'Helvetica Neue', 'sans-serif' !important;
+}
+
+/* ===== SOBRESCRIBIR DIVS CUSTOM CON ESTILOS INLINE =====
+.stMarkdown div[style*="background-color: #f4f4f4"] {
+    background-color: #ffffff !important;
+}
+
+.stMarkdown div[style*="display: flex"] > div[style*="background-color: #f4f4f4"] {
+    background-color: #ffffff !important;
+} */
+
+/* ===== SOBRESCRIBIR TEMA DE STREAMLIT ===== */
+
+/* .stApp [data-testid="stHeader"] {
+    background: transparent !important;
+} */
+
+.stApp [data-testid="stToolbar"] {
+    background: transparent !important;
+} */
+
+
+/* ===== HEADER Y TÍTULOS ===== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Open Sans', 'Helvetica Neue', 'sans-serif' !important;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    color: var(--text-primary);
+}
+
+.main-title {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.section-title {
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 2rem 0 1rem 0;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 1rem;
+}
+
+
+/* .chart-title, .traffic-subtitle {
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: left;
+    margin-bottom: 1.5rem;
+} */
+
+
+/* ===== GRÁFICOS Y VISUALIZACIONES ===== */
+div[data-testid="stPlotlyChart"] {
+    background: var(--background-card);
+    border-radius: 16px;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px var(--shadow-color);
+    margin: 1rem 0;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Estructura interna del gráfico - FORZAR CONTENCIÓN */
+div[data-testid="stPlotlyChart"] .js-plotly-plot {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    /* box-sizing: border-box !important; */
+    max-width: 100% !important;
+    max-height: 100% !important;
+}
+
+/* Forzar contención del elemento plotly interno */
+div[data-testid="stPlotlyChart"] .js-plotly-plot .plotly {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: hidden !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+}
+
+/* Contener todos los elementos SVG/Canvas */
+div[data-testid="stPlotlyChart"] .js-plotly-plot .plotly > * {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    overflow: hidden !important;
+}
+
+/* === MODEBAR DENTRO DEL CONTENEDOR, AJUSTADO === */
+div[data-testid="stPlotlyChart"] .js-plotly-plot .plotly .modebar {
+    position: absolute !important;
+    top: 0rem !important;           /* Ajustado para respetar padding */
+    right: 1rem !important;         /* Ajustado para respetar padding */
+    /* background: rgba(255, 255, 255, 0) !important; */
+    border: 1px solid rgba(155, 155, 155, 0.3) !important;
+    border-radius: 8px !important;
+    padding: 0.25rem !important;
+    z-index: 10 !important;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+    margin: 0 !important;
+    width: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    opacity: 1 !important;
+    display: flex !important;
+    gap: 4px;
+}
+
+/* Asegura que los botones se muestran */
+div[data-testid="stPlotlyChart"] .modebar-btn {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: inline-block !important;
+}
+
+
+/* ===== KEPLER MAP CONTAINER ===== */
+.kepler-map-container {
+    background: var(--background-card);
+    border-radius: 16px;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px var(--shadow-color);
+    margin: 2rem 0;
+    overflow: hidden;
+}
+
+.kepler-gl .side-panel {
+    background: var(--background-card) !important;
+    border-right: 1px solid var(--border-color) !important;
+}
+
+.kepler-gl .side-bar__close {
+    display: none !important;
+}
+
+
+/* ===== ANIMACIONES Y TRANSICIONES ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+
+/* ===== RESPONSIVO =====
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    div[data-testid="metric-container"] {
+        padding: 1rem;
+    }
+    
+    div[data-testid="metric-container"] [data-testid="metric-value"] {
+        font-size: 1rem !important;
+    }
+    
+    .section-title {
+        font-size: 1.25rem;
+    }
+} */
+
+/* ===== LOADING SPINNER ===== */
+div[data-testid="stSpinner"] > div {
+    border-color: var(--primary-color) transparent var(--primary-color) transparent !important;
+}
+
+/* ===== CHECKBOX Y RADIO BUTTONS ===== */
+input[type="checkbox"] {
+    accent-color: var(--primary-color);
+}
+
+input[type="radio"] {
+    accent-color: var(--primary-color);
+}

@@ -1,0 +1,249 @@
+
+[theme]
+# The preset Streamlit theme that your custom theme inherits from.
+# This can be one of the following: "light" or "dark".
+base = "dark"
+
+# Colores principales
+primaryColor = "#78324f"
+backgroundColor = "#f4f4f4"
+#secondaryBackgroundColor = "#ffffff"
+textColor = "#4a4a4a"
+#linkColor = "#9a647b"
+#codeBackgroundColor = "#4a4a4a"
+
+# Tipografía
+font = "Open Sans, Helvetica Neue, sans-serif"
+headingFont = "Open Sans, Helvetica Neue, sans-serif"
+codeFont = "monospace"
+
+# Bordes y radios
+borderColor = "#9b9b9b"
+# dataframeBorderColor = "#9b9b9b"
+baseRadius = "6px"
+# buttonRadius = "8px"
+
+# Otros
+showWidgetBorder = true
+showSidebarBorder = true
+baseFontSize = 16
+
+# # Background color of the app.
+# backgroundColor =
+
+# # Background color used for most interactive widgets.
+# secondaryBackgroundColor =
+
+# # Color used for almost all text.
+# textColor =
+
+# # Color used for all links.
+# linkColor =
+
+# # Background color used for code blocks.
+# codeBackgroundColor =
+
+# # The font family for all text, except code blocks.
+# # This can be one of the following:
+# # - "sans-serif"
+# # - "serif"
+# # - "monospace"
+# # - The `family` value for a custom font table under [[theme.fontFaces]]
+# # - A comma-separated list of these (as a single string) to specify
+# #   fallbacks
+# # For example, you can use the following:
+# # font = "cool-font, fallback-cool-font, sans-serif"
+# font =
+
+# # The font family to use for code (monospace) in the sidebar.
+# # This can be one of the following:
+# # - "sans-serif"
+# # - "serif"
+# # - "monospace"
+# # - The `family` value for a custom font table under [[theme.fontFaces]]
+# # - A comma-separated list of these (as a single string) to specify
+# #   fallbacks
+# codeFont =
+
+# # Sets the font size (in pixels or rem) for code blocks and code text.
+# # This applies to `st.code`, `st.json`, and `st.help`.
+# # It does not apply to inline code, which is set by default to 0.75em.
+# # When unset, the code font size will be 0.875rem.
+# codeFontSize =
+
+# # The font family to use for headings.
+# # This can be one of the following:
+# # - "sans-serif"
+# # - "serif"
+# # - "monospace"
+# # - The `family` value for a custom font table under [[theme.fontFaces]]
+# # - A comma-separated list of these (as a single string) to specify
+# #   fallbacks
+# # If no heading font is set, Streamlit uses `theme.font` for headings.
+# headingFont =
+
+# # An array of fonts to use in your app.
+# # Each font in the array is a table (dictionary) that can have the
+# # following attributes, closely resembling CSS font-face definitions:
+# # - family
+# # - url
+# # - weight (optional)
+# # - style (optional)
+# # - unicodeRange (optional)
+# # To host a font with your app, enable static file serving with
+# # `server.enableStaticServing=true`.
+# # You can define multiple [[theme.fontFaces]] tables, including multiple
+# # tables with the same family if your font is defined by multiple files.
+# # For example, a font hosted with your app may have a [[theme.fontFaces]]
+# # table as follows:
+# # [[theme.fontFaces]]
+# # family = "font_name"
+# # url = "app/static/font_file.woff"
+# # weight = "400"
+# # style = "normal"
+# fontFaces =
+
+# # The radius used as basis for the corners of most UI elements.
+# # This can be one of the following:
+# # - "none"
+# # - "small"
+# # - "medium"
+# # - "large"
+# # - "full"
+# # - The number in pixels or rem.
+# # For example, you can use "10px", "0.5rem", or "2rem". To follow best
+# # practices, use rem instead of pixels when specifying a numeric size.
+# baseRadius =
+
+# # The radius used as basis for the corners of buttons.
+# # This can be one of the following:
+# # - "none"
+# # - "small"
+# # - "medium"
+# # - "large"
+# # - "full"
+# # - The number in pixels or rem.
+# # For example, you can use "10px", "0.5rem", or "2rem". To follow best
+# # practices, use rem instead of pixels when specifying a numeric size.
+# # If no button radius is set, Streamlit uses `theme.baseRadius` instead.
+# buttonRadius =
+
+# # The color of the border around elements.
+# borderColor =
+
+# # The color of the border around dataframes and tables.
+# # If no dataframe border color is set, Streamlit uses `theme.borderColor`
+# # instead.
+# dataframeBorderColor =
+
+# # Whether to show a border around input widgets.
+# showWidgetBorder =
+
+# # Sets the root font size (in pixels) for the app.
+# # This determines the overall scale of text and UI elements.
+# # When unset, the font size will be 16px.
+# baseFontSize =
+
+# # Whether to show a vertical separator between the sidebar and the main
+# # content area.
+
+[theme.header]
+backgroundColor = "#252d32"
+
+
+
+
+
+[logger]
+
+# Level of logging for Streamlit's internal logger: "error", "warning",
+# "info", or "debug".
+# Default: "info"
+level = "error"
+
+# String format for logging messages. If logger.datetimeFormat is set,
+# logger messages will default to `%(asctime)s.%(msecs)03d %(message)s`.
+# See Python's documentation for available attributes:
+# https://docs.python.org/3/library/logging.html#formatter-objects
+# Default: "%(asctime)s %(message)s"
+messageFormat = "%(asctime)s %(message)s"
+
+
+
+[client]
+
+# Controls whether uncaught app exceptions and deprecation warnings
+# are displayed in the browser. This can be one of the following:
+# - "full"       : In the browser, Streamlit displays app deprecation
+#                  warnings and exceptions, including exception types,
+#                  exception messages, and associated tracebacks.
+# - "stacktrace" : In the browser, Streamlit displays exceptions,
+#                  including exception types, generic exception messages,
+#                  and associated tracebacks. Deprecation warnings and
+#                  full exception messages will only print to the
+#                  console.
+# - "type"       : In the browser, Streamlit displays exception types and
+#                  generic exception messages. Deprecation warnings, full
+#                  exception messages, and associated tracebacks only
+#                  print to the console.
+# - "none"       : In the browser, Streamlit displays generic exception
+#                  messages. Deprecation warnings, full exception
+#                  messages, associated tracebacks, and exception types
+#                  will only print to the console.
+# - True         : This is deprecated. Streamlit displays "full"
+#                  error details.
+# - False        : This is deprecated. Streamlit displays "stacktrace"
+#                  error details.
+# Default: "full"
+showErrorDetails = "full"
+
+# Change the visibility of items in the toolbar, options menu,
+# and settings dialog (top right of the app).
+# Allowed values:
+# - "auto"      : Show the developer options if the app is accessed through
+#                 localhost or through Streamlit Community Cloud as a developer.
+#                 Hide them otherwise.
+# - "developer" : Show the developer options.
+# - "viewer"    : Hide the developer options.
+# - "minimal"   : Show only options set externally (e.g. through
+#                 Streamlit Community Cloud) or through st.set_page_config.
+#                 If there are no options left, hide the menu.
+# Default: "auto"
+toolbarMode = "auto"
+
+# Controls whether to display the default sidebar page navigation in a
+# multi-page app. This only applies when app's pages are defined by the
+# `pages/` directory.
+# Default: true
+showSidebarNavigation = true
+
+
+[server]
+runOnSave = true
+
+
+[browser]
+
+# Internet address where users should point their browsers in order to
+# connect to the app. Can be IP address or DNS name and path.
+# This is used to:
+# - Set the correct URL for CORS and XSRF protection purposes.
+# - Show the URL on the terminal
+# - Open the browser
+# Default: "localhost"
+serverAddress = "localhost"
+
+# Whether to send usage statistics to Streamlit.
+# Default: true
+gatherUsageStats = true
+
+# Port where users should point their browsers in order to connect to the
+# app.
+# This is used to:
+# - Set the correct URL for XSRF protection purposes.
+# - Show the URL on the terminal (part of `streamlit run`).
+# - Open the browser automatically (part of `streamlit run`).
+# This option is for advanced use cases. To change the port of your app, use
+# `server.Port` instead.
+# Default: whatever value is set in server.port.
+serverPort = 8501
