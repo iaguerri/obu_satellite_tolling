@@ -146,9 +146,17 @@ with st.container():
     }, 200);
     </script>
     """
+        
+        hide_side_panel_css = """
+        <style>
+            div[class*="side-bar__close"] {
+                    display: none !important;
+            }
+                </style>
+                """
 
 html_content = load_html("./data/kepler_map_obu_trips.html")
-html_inyectado = html_content + html_fix
+html_inyectado = html_content + html_fix + hide_side_panel_css
 components.html(html_inyectado, height=800, width=2000, scrolling=False)
 
 del gdf_trips, gdf_lines, html_inyectado, html_content, html_fix, css_content
