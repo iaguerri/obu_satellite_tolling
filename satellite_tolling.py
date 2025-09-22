@@ -116,7 +116,7 @@ median_distance = gdf_lines["distance_km"].median().round(2)
 
 st.markdown("<div style='height: 20px;'></div>", unsafe_allow_html=True)
 st.markdown("<h3 class='section-title'>KPIs</h3>", unsafe_allow_html=True)
-col1, col2, col3, col4, col5 = st.columns(6)
+col1, col2, col3, col4, col5 = st.columns(5)
 with col1:
     st.metric("Last Update", last_update)
 with col2:
