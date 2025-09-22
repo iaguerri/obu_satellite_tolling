@@ -116,7 +116,7 @@ median_distance = gdf_lines["distance_km"].median().round(2)
 
 st.markdown("<div style='height: 20px;'></div>", unsafe_allow_html=True)
 st.markdown("<h3 class='section-title'>KPIs</h3>", unsafe_allow_html=True)
-col1, col2, col3, col4, col5, col6  = st.columns(6)
+col1, col2, col3, col4, col5 = st.columns(6)
 with col1:
     st.metric("Last Update", last_update)
 with col2:
@@ -126,8 +126,6 @@ with col3:
 with col4:
     st.metric("Total trip length", f"{total_distance:.0f} km")
 with col5:
-    st.metric(label="Sales", value="") #tarificacion (??¿)
-with col6:
     st.metric(label="Median trip length", value=f"{median_distance:.0f} km")
 
 
